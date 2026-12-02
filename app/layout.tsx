@@ -39,6 +39,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${display.variable} ${sans.variable} ${arabic.variable}`}>
       <body>
         {children}
+        <Script
+          src="https://shown.io/metrics/7Z8ERoJq9w"
+          strategy="afterInteractive"
+        />
         <Script id="google-tag-config" strategy="afterInteractive">
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){window.dataLayer.push(arguments);}
