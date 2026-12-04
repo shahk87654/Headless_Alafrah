@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <Script
-          src="https://shown.io/metrics/7Z8ERoJq9w"
+          src="https://shown.io/metrics/XZ0OrwLg9r"
           strategy="afterInteractive"
         />
         <Script id="google-tag-config" strategy="afterInteractive">
